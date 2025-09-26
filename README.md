@@ -33,8 +33,8 @@ Based on `config/health.php`:
 1. **Clone the repository**
 
     ```bash
-    git clone https://github.com/yourusername/laravel-health-check-service.git
-    cd laravel-health-check-service
+    git clone https://github.com/RashidNumbo/Health-Check-Service-Laravel-.git
+    cd Health-Check-Service-Laravel-
     ```
 
 2. **Install dependencies**
@@ -343,4 +343,4 @@ This project is open-sourced software licensed under the [MIT license](LICENSE).
 
 ## Support
 
-If you encounter any issues, please [open an issue](https://github.com/yourusername/laravel-health-check-service/issues).
+If you encounter any issues, please [open an issue](hhttps://github.com/RashidNumbo/Health-Check-Service-Laravel-/issues).
