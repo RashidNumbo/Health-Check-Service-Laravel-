@@ -1,0 +1,29 @@
+<?php
+
+namespace App\Providers;
+
+use App\Services\EndpointChecker;
+use App\Services\HealthCheckService;
+use Illuminate\Support\ServiceProvider;
+
+
+class AppServiceProvider extends ServiceProvider
+{
+    /**
+     * Register any application services.
+     */
+    public function register(): void
+    {
+        //
+         $this->app->singleton(EndpointChecker::class);
+        $this->app->singleton(HealthCheckService::class);
+    }
+
+    /**
+     * Bootstrap any application services.
+     */
+    public function boot(): void
+    {
+        //
+    }
+}
